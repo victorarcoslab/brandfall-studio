@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "updated": "2026-12-02",
+ "how_to_use": "Each daily batch of 5 Shorts: 2 scripts in mold A, 2 in mold B, 1 control (current format, mold=\"control\"). Record the mold id in the script JSON (field \"mold\") so the Performance Analyst can compare. Keep the story original: copy the MOLD (structure), never the video. All office rules still apply (English, 60-90 s, payoff at the very end, no spoken CTA, truthful, fictional people).",
+ "common": {
+  "opening": "First spoken sentence IS the title question/claim, word for word. No setup before it.",
+  "first_frame": "Close-up of the protagonist's face with a strong expression; the question as on-screen text. No wide establishing shot first.",
+  "escalation": "Visible time or stakes jumps (Day 1 / Month 1 / Year 1, or price 1 -> 2 -> 3). Each jump gets its own label.",
+  "ending": "A twist or reversal in the last line. Last illustration carries a one-word comment prompt as a LABEL only (e.g. 'RIDGES OR SMOOTH?'), never spoken.",
+  "viewer_life": "Topic must be something the viewer owns, pays, earns or lives: coins, price tags, rent, paycheck, boss, family, their city/state/job. No billionaires, no distant case studies.",
+  "pacing": "Framing changes every 1.5-2 s in the first 10 s and every 2.5-3 s after, using 2-3 crops of the same still (full scene, face, object/number). Long video: every 3-4 s."
+ },
+ "channels": {
+  "brandfall": [
+   {
+    "id": "one_decision",
+    "slot": "A",
+    "pattern": "The one decision that killed (or saved) X: open on the decision, pay it off with the number at the end.",
+    "title_examples": [
+     "The $50 Million Deal That Killed Blockbuster",
+     "Kodak Invented the Digital Camera. Then Buried It."
+    ],
+    "evidence": [
+     "business documentary channels (case-study structure), outlierkit/faceless.my 2026"
+    ]
+   },
+   {
+    "id": "rival_vs_rival",
+    "slot": "B",
+    "pattern": "Two companies, same market, opposite choices; the chart shows who won.",
+    "title_examples": [
+     "Netflix vs Blockbuster: The 10-Year Chart"
+    ],
+    "evidence": [
+     "two_rivals mold, Cashflow Tales outlier"
+    ]
+   },
+   {
+    "id": "where_did_it_go",
+    "slot": "queue",
+    "pattern": "What happened to X? From everywhere to nowhere in N years.",
+    "title_examples": [
+     "What Happened to RadioShack?"
+    ],
+    "evidence": [
+     "what happened to search demand"
+    ]
+   }
+  ]
+ },
+ "decision_rules": {
+  "compare_after": "10 published Shorts per mold, each measured at 48 h",
+  "keep_if": "median views >= 2x control, OR more subscribers per 1,000 views with equal or better retention",
+  "retire_if": "3 videos in a row stall in the first-test band (within +-15% of each other and of the channel's usual stall)",
+  "promote_to_long": "a Short with views >= 3x the channel's 30-upload median becomes the next long-video topic, same mold, same question in title and cover",
+  "north_star": "long-form watch hours per day (YouTube Analytics API, creatorContentType==videoOnDemand). Target 67 h/day to reach 4,000 h before 2027-01-31"
+ },
+ "formatos_queries": [
+  "what happened to",
+  "why did company fail",
+  "rise and fall",
+  "business documentary",
+  "the decision that killed"
+ ]
+}
