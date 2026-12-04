@@ -1,6 +1,6 @@
 # Branding — Brandfall
-- Nome: **Brandfall**. Handle sugerido no YouTube: @BrandfallHQ (reservas: @Brandfall, @BrandfallStories). TikTok: @brandfallhq.
-  Disponibilidade dos @ não pôde ser conferida da nuvem; busca na web em 2026-12-01 não achou canal com esse nome.
+- Nome: **Brandfall**. Canal no YouTube (criado em 2026-12-04): @BrandfallChannel, ID UCWvZlUVImUJv9VxyvlDad7w. TikTok: @brandfallhq.
+  Repositório: github.com/victorarcoslab/brandfall-studio (público).
 - Conceito: documentários de negócio: uma empresa real, a decisão que fez ou quebrou ela, com os números na tela (molde MagnatesMedia/Company Man).
 - perfil-oficial.png: 1000x1000, seguro para recorte circular. banner-youtube.png: 2560x1440, texto na área segura.
 - Paleta: fundo #14161B, contorno #0A0B0E, destaque #E83B3F, corpo #F6BA1E, enfeite #34C778. Fontes e estilo: criador-de-videos/quadro/estilos.py.
