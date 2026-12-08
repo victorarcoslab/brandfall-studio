@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-09",
+ "videos": [
+  {
+   "slot": 1,
+   "id": "7TQvaWOtuyQ",
+   "title": "Why Excite Rejected Buying Google for $750,000 in 1999",
+   "topic": "Excite's refusal to buy Google",
+   "publish_at": "2026-12-09T13:05:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 2,
+   "id": "9FSEbQsMg5w",
+   "title": "How a $19 Billion Fleet Trap Crushed Hertz in 2020",
+   "topic": "Hertz Bankruptcy and Recovery",
+   "publish_at": "2026-12-09T17:05:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 3,
+   "id": "zCp296p0eAk",
+   "title": "Why Coca-Cola Killed Its 99-Year Secret Formula in 1985",
+   "topic": "The New Coke marketing disaster of 1985",
+   "publish_at": "2026-12-09T21:05:00+00:00",
+   "estilo": "cena3d"
+  }
+ ]
+}
