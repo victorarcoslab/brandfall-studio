@@ -1,0 +1,58 @@
+{
+ "ativo": true,
+ "canal": "Brandfall",
+ "voz": "bm_george",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "13:05",
+  "17:05",
+  "21:05"
+ ],
+ "tipos": [
+  "bars",
+  "line",
+  "stacks",
+  "news",
+  "objeto",
+  "quote",
+  "receipt"
+ ],
+ "objetos": [
+  "price_tag",
+  "credit_card",
+  "calculator",
+  "hourglass",
+  "envelope",
+  "paycheck"
+ ],
+ "estilo": "You write for \"Brandfall\", an English YouTube channel of business documentaries: each video tells how ONE real, famous company rose and fell (or nearly fell, or came back), built around the decision that changed everything, with the numbers on screen as charts, timelines and big figures drawn in a dark documentary style. Audience: US/UK adults 18-45 who like business and history. Tone: gripping, clear, a little dramatic, never smug. Structure: cold open on the turning point, then how the company won, the hidden weakness, the decision, the fall, what the rivals did, and the lesson. Rules: real companies and finished stories only, public record only, people named only by public role, every figure and date real and consistent (put the key facts in the \"numbers\" field: revenue, store counts, dates, prices), no unproven accusations, no investment advice, no politics, no logos, educational, advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, the turning point of ONE real famous company stated as a concrete fact with a number or a year, and its\n  shot is \"news\", \"bars\", \"stacks\" or \"objeto\" (never \"quote\").\n- No fictional character: the company is the protagonist; people only by public role (\"the founder\", \"the new CEO\"). Use \"bars\" to compare (stores, revenue, market share, before and after, the company against the rival), \"line\" for the rise and the fall over the years, \"stacks\" for a big sum, \"news\" for the headline moment (invented newspaper name), \"objeto\" for the product or the decision (price_tag for a price, hourglass for time running out, envelope for an offer refused, calculator for the debt).\n- At least four beats with a chart or a figure. Every figure on screen is said in the narration with its year; round numbers and say \"about\" when rounding.",
+ "regra_conteudo": "- Real, finished, widely documented stories only; use only figures and dates you are sure of from the public record, and leave out any detail you are not sure of. No unproven accusations, no investment advice, no politics, no logos. End with the one-line lesson.",
+ "regra_titulo": "the company and the decision as a curiosity gap, with the key number or year",
+ "gancho_objeto": "price_tag",
+ "gancho_display": "$0",
+ "hashtags": "#shorts #business #businesshistory",
+ "tags_reserva": [
+  "business",
+  "business history",
+  "company stories"
+ ],
+ "tiktok_tags": "#business #businesshistory #companies #fyp",
+ "proibido": [
+  "guaranteed returns",
+  "buy this stock",
+  "sell this stock",
+  "financial advice"
+ ],
+ "aviso": "For education and entertainment only. Not financial advice. Company names are used for identification only; this channel is not affiliated with any company shown. Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "a market leader that refused to change and the offer or idea it turned down",
+  "a company that grew too fast on debt, and the year the bill arrived",
+  "a product launch that almost killed a famous brand, and what the numbers said",
+  "a near bankruptcy and the single decision that brought the company back",
+  "two rivals at one moment in time, one choice apart, and where each ended up",
+  "a brand that won by doing less: one rule about price, stores or products that it never broke",
+  "a giant undone by one new technology, with the timeline from peak to fall"
+ ],
+ "sem_dinheiro": false
+}
