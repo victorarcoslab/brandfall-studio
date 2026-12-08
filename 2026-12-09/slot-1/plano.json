@@ -1,0 +1,293 @@
+{
+ "day": "2026-12-09",
+ "slot": 1,
+ "fps": 24,
+ "total": 74.63,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.901,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "BLOCKBUSTER",
+      "REJECTS OFFER",
+      "FOR NETFLIX"
+     ],
+     "circle": "REJECTS",
+     "sub": "CEO John Antioco laughs off the $50 million acquisition proposal."
+    },
+    "frames": 118,
+    "seed": 0
+   }
+  },
+  {
+   "i": 1,
+   "start": 4.901,
+   "end": 10.934,
+   "spec": {
+    "type": "bars",
+    "title": "GLOBAL\\NSTORES",
+    "subtitle": "Total retail locations",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "1995",
+      "value": 4500.0
+     },
+     {
+      "label": "2000",
+      "value": 7700.0
+     }
+    ],
+    "hero": 1,
+    "frames": 145,
+    "seed": 0
+   }
+  },
+  {
+   "i": 2,
+   "start": 10.934,
+   "end": 17.244,
+   "spec": {
+    "type": "line",
+    "title": "ANNUAL REVENUE",
+    "subtitle": "In billions of dollars",
+    "fmt": "${:,}",
+    "points": [
+     4000000000.0,
+     5000000000.0,
+     5900000000.0,
+     6050000000.0
+    ],
+    "x_labels": [
+     "2000",
+     "2004"
+    ],
+    "frames": 151,
+    "seed": 0
+   }
+  },
+  {
+   "i": 3,
+   "start": 17.244,
+   "end": 23.001,
+   "spec": {
+    "type": "receipt",
+    "store": "BLOCKBUSTER",
+    "items": [
+     {
+      "label": "Movie Rental",
+      "value": "$4.00"
+     },
+     {
+      "label": "Late Fee",
+      "value": "$15.00"
+     },
+     {
+      "label": "Popcorn",
+      "value": "$3.50"
+     }
+    ],
+    "total_label": "TOTAL",
+    "total_value": "$22.50",
+    "frames": 138,
+    "seed": 0
+   }
+  },
+  {
+   "i": 4,
+   "start": 23.001,
+   "end": 28.316,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "VERY SMALL",
+     "NICHE BUSINESS"
+    ],
+    "highlight": "NICHE",
+    "frames": 128,
+    "seed": 0
+   }
+  },
+  {
+   "i": 5,
+   "start": 28.316,
+   "end": 32.864,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "THE RENTAL ERA",
+    "name": "TIME",
+    "display": "",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "RETAIL TRAFFIC",
+      "sub": "Falling rapidly"
+     },
+     {
+      "label": "STREAMING",
+      "sub": "The new standard"
+     }
+    ],
+    "frames": 109,
+    "seed": 5
+   }
+  },
+  {
+   "i": 6,
+   "start": 32.864,
+   "end": 39.977,
+   "spec": {
+    "type": "bars",
+    "title": "NETFLIX USERS",
+    "subtitle": "Paid subscribers",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "2003",
+      "value": 1500000.0
+     },
+     {
+      "label": "2005",
+      "value": 4200000.0
+     }
+    ],
+    "hero": 1,
+    "frames": 171,
+    "seed": 0
+   }
+  },
+  {
+   "i": 7,
+   "start": 39.977,
+   "end": 46.0,
+   "spec": {
+    "type": "stacks",
+    "title": "CASH OUTFLOW",
+    "subtitle": "2004 Special Dividends",
+    "unit": 10000000.0,
+    "items": [
+     {
+      "label": "RESERVES",
+      "amount": 100000000.0
+     },
+     {
+      "label": "DIVIDEND",
+      "amount": 900000000.0
+     }
+    ],
+    "frames": 145,
+    "seed": 0
+   }
+  },
+  {
+   "i": 8,
+   "start": 46.0,
+   "end": 51.818,
+   "spec": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "FINAL BALANCE",
+    "name": "DEBT",
+    "display": "$1.1B",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "LIQUIDITY",
+      "sub": "Zero"
+     },
+     {
+      "label": "STATUS",
+      "sub": "Chapter 11"
+     }
+    ],
+    "frames": 140,
+    "seed": 8
+   }
+  },
+  {
+   "i": 9,
+   "start": 51.818,
+   "end": 57.502,
+   "spec": {
+    "type": "line",
+    "title": "NETFLIX REVENUE",
+    "subtitle": "In billions of dollars",
+    "fmt": "${:,}",
+    "points": [
+     500000000.0,
+     1200000000.0,
+     1670000000.0,
+     2160000000.0
+    ],
+    "x_labels": [
+     "2004",
+     "2010"
+    ],
+    "frames": 136,
+    "seed": 0
+   }
+  },
+  {
+   "i": 10,
+   "start": 57.502,
+   "end": 63.098,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "THE 2000 OFFER",
+    "name": "NETFLIX",
+    "display": "$0",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "PRICE",
+      "sub": "$50,000,000"
+     },
+     {
+      "label": "DECISION",
+      "sub": "Rejected"
+     }
+    ],
+    "frames": 134,
+    "seed": 10
+   }
+  },
+  {
+   "i": 11,
+   "start": 63.098,
+   "end": 69.003,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Netflix is",
+     "worth $300",
+     "billion"
+    ],
+    "highlight": "$300",
+    "frames": 142,
+    "seed": 0
+   }
+  },
+  {
+   "i": 12,
+   "start": 69.003,
+   "end": 74.63,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "ADAPT OR",
+     "BECOME",
+     "HISTORY"
+    ],
+    "highlight": "HISTORY",
+    "frames": 135,
+    "seed": 0
+   }
+  }
+ ]
+}
