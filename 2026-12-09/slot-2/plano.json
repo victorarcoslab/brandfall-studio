@@ -1,0 +1,318 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 74.452,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.447,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "HERTZ FILES",
+      "FOR",
+      "BANKRUPTCY"
+     ],
+     "circle": "BANKRUPTCY",
+     "sub": "Iconic rental company collapses under $19 billion debt."
+    },
+    "frames": 107,
+    "seed": 43
+   }
+  },
+  {
+   "i": 1,
+   "start": 4.447,
+   "end": 9.425,
+   "spec": {
+    "type": "bars",
+    "title": "GLOBAL SCALE\nLOCATIONS",
+    "subtitle": "A century of expansion",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "USA",
+      "value": 3000.0
+     },
+     {
+      "label": "Global",
+      "value": 7200.0
+     }
+    ],
+    "hero": 1,
+    "frames": 119,
+    "seed": 43
+   }
+  },
+  {
+   "i": 2,
+   "start": 9.425,
+   "end": 14.973,
+   "spec": {
+    "type": "stacks",
+    "title": "Borrowed Growth",
+    "subtitle": "The cost of a 700,000 car",
+    "unit": 211111111.1111111,
+    "items": [
+     {
+      "label": "Equity",
+      "amount": 2000000000.0
+     },
+     {
+      "label": "Debt",
+      "amount": 19000000000.0
+     }
+    ],
+    "frames": 133,
+    "seed": 43
+   }
+  },
+  {
+   "i": 3,
+   "start": 14.973,
+   "end": 21.192,
+   "spec": {
+    "type": "line",
+    "title": "Annual Revenue",
+    "subtitle": "Peaking before the crash",
+    "fmt": "${:,}",
+    "points": [
+     8800000000.0,
+     9500000000.0,
+     9200000000.0,
+     5200000000.0
+    ],
+    "x_labels": [
+     "2017",
+     "2020"
+    ],
+    "frames": 149,
+    "seed": 43
+   }
+  },
+  {
+   "i": 4,
+   "start": 21.192,
+   "end": 25.949,
+   "spec": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Interest Math",
+    "name": "HERTZ",
+    "display": "$9.2B",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Revenue 2019",
+      "sub": "Fueling the debt payments"
+     },
+     {
+      "label": "Fixed Costs",
+      "sub": "Billions in overhead"
+     }
+    ],
+    "frames": 114,
+    "seed": 47
+   }
+  },
+  {
+   "i": 5,
+   "start": 25.949,
+   "end": 31.056,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GLOBAL TRAVEL",
+      "COMES TO",
+      "A HALT"
+     ],
+     "circle": "HALT",
+     "sub": "Pandemic grounds flights and empties rental lots worldwide."
+    },
+    "frames": 123,
+    "seed": 43
+   }
+  },
+  {
+   "i": 6,
+   "start": 31.056,
+   "end": 36.946,
+   "spec": {
+    "type": "bars",
+    "title": "AIRPORT RENT\nVOLUME",
+    "subtitle": "April 2020 versus normal",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Normal",
+      "value": 100.0
+     },
+     {
+      "label": "April",
+      "value": 10.0
+     }
+    ],
+    "hero": 1,
+    "frames": 141,
+    "seed": 43
+   }
+  },
+  {
+   "i": 7,
+   "start": 36.946,
+   "end": 41.15,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "Asset Value",
+    "name": "RESALE",
+    "display": "",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Used Market",
+      "sub": "Prices falling rapidly"
+     },
+     {
+      "label": "Collateral",
+      "sub": "Fleet value evaporates"
+     }
+    ],
+    "frames": 101,
+    "seed": 50
+   }
+  },
+  {
+   "i": 8,
+   "start": 41.15,
+   "end": 46.662,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "THE BILL",
+     "IS DUE",
+     "NOW"
+    ],
+    "highlight": "DUE",
+    "frames": 132,
+    "seed": 43
+   }
+  },
+  {
+   "i": 9,
+   "start": 46.662,
+   "end": 52.157,
+   "spec": {
+    "type": "stacks",
+    "title": "Missed Payment",
+    "subtitle": "The May 2020 deadline",
+    "unit": 4444444.444444444,
+    "items": [
+     {
+      "label": "Cash",
+      "amount": 50000000.0
+     },
+     {
+      "label": "Required",
+      "amount": 400000000.0
+     }
+    ],
+    "frames": 132,
+    "seed": 43
+   }
+  },
+  {
+   "i": 10,
+   "start": 52.157,
+   "end": 58.55,
+   "spec": {
+    "type": "line",
+    "title": "Share Price",
+    "subtitle": "The 2020 collapse",
+    "fmt": "${:,}",
+    "points": [
+     20.0,
+     15.0,
+     7.0,
+     3.0,
+     1.0
+    ],
+    "x_labels": [
+     "Feb",
+     "May"
+    ],
+    "frames": 153,
+    "seed": 43
+   }
+  },
+  {
+   "i": 11,
+   "start": 58.55,
+   "end": 64.283,
+   "spec": {
+    "type": "bars",
+    "title": "STOCK PRICE\n2020",
+    "subtitle": "From high to penny stock",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Feb",
+      "value": 20.0
+     },
+     {
+      "label": "Jun",
+      "value": 1.0
+     }
+    ],
+    "hero": 1,
+    "frames": 138,
+    "seed": 43
+   }
+  },
+  {
+   "i": 12,
+   "start": 64.283,
+   "end": 69.913,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "Bankruptcy Exit",
+    "name": "RECOVERY",
+    "display": "PAID",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Used Car Boom",
+      "sub": "Asset values soared"
+     },
+     {
+      "label": "Creditors Paid",
+      "sub": "Full recovery in 2021"
+     }
+    ],
+    "frames": 135,
+    "seed": 55
+   }
+  },
+  {
+   "i": 13,
+   "start": 69.913,
+   "end": 74.452,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "DEBT IS",
+     "A TOOL",
+     "NOT A SHIELD"
+    ],
+    "highlight": "TOOL",
+    "frames": 109,
+    "seed": 43
+   }
+  }
+ ]
+}

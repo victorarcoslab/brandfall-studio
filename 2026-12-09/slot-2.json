@@ -1,0 +1,60 @@
+{
+ "slot": 2,
+ "day": "2026-12-09",
+ "title": "How a $19 Billion Fleet Trap Crushed Hertz in 2020",
+ "description": "Hertz built a $19 billion debt pile to buy 700,000 cars, leaving no margin for error when global travel stopped in 2020. Forced into Chapter 11 bankruptcy, the rental giant faced total collapse before an unexpected used-car boom saved it.\n\nFor education and entertainment only. Not financial advice. Company names are used for identification only; this channel is not affiliated with any company shown. Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #business #businesshistory",
+ "tags": [
+  "hertz",
+  "hertz bankruptcy",
+  "business history",
+  "brandfall",
+  "finance",
+  "debt",
+  "business documentary",
+  "car rental",
+  "chapter 11",
+  "used car market"
+ ],
+ "topic": "Hertz Bankruptcy and Recovery",
+ "roteiro_title": "The $19 Billion Car Crash",
+ "qa": {
+  "ok": true,
+  "duracao": 74.45,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [1.0, 10.0, 100.0, 3000.0, 7200.0, 50000000.0, 2000000000.0]"
+  ]
+ },
+ "tomadas": [
+  "news",
+  "bars",
+  "stacks",
+  "line",
+  "objeto",
+  "news",
+  "bars",
+  "objeto",
+  "quote",
+  "stacks",
+  "line",
+  "bars",
+  "objeto",
+  "quote"
+ ],
+ "narracao": [
+  "In 2020, a $19 billion debt pile crushed Hertz.",
+  "The company built a global empire with over 10,000 rental locations.",
+  "To buy 700,000 cars, it borrowed billions, using the fleet as collateral.",
+  "By 2019, revenue reached $9.2 billion, but the debt was growing faster.",
+  "The math was simple: as long as people traveled, interest was manageable.",
+  "But in March 2020, global travel came to a sudden, absolute standstill.",
+  "Revenue plummeted as airport rentals vanished almost overnight in April 2020.",
+  "Then the real crisis hit: the market value of used cars crashed.",
+  "Lenders demanded immediate cash payments because their collateral was losing value.",
+  "Hertz needed $400 million by May 2020, but the accounts were empty.",
+  "On May 22, 2020, the company finally filed for Chapter 11 bankruptcy protection.",
+  "Its stock price crashed from about $20 in February 2020 to 56 cents.",
+  "Surprisingly, a 2021 used-car boom allowed the company to pay everyone back.",
+  "Debt is a powerful tool until the world stops moving."
+ ]
+}

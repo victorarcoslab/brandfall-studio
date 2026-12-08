@@ -1,0 +1,255 @@
+{
+ "topic": "The New Coke marketing disaster of 1985",
+ "title": "The $4 Million Mistake That Saved Coca-Cola",
+ "character": "Leadership, Coca-Cola",
+ "retention_devices": "The peak is the 79-day reversal in beat 11; re-hooks at the formula abandonment in beat 4 and the sewer protests in beat 8.",
+ "beats": [
+  {
+   "say": "In 1985, Coca-Cola killed its own legendary secret formula.",
+   "emotion": "shock",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "COKE KILLS",
+      "LEGENDARY",
+      "FORMULA"
+     ],
+     "circle": "KILLS",
+     "sub": "The company abandons its 99-year-old recipe for a sweeter taste."
+    }
+   }
+  },
+  {
+   "say": "Since 1945, its market share had collapsed from 60% down to 24%.",
+   "emotion": "serious",
+   "shot": {
+    "type": "line",
+    "title": "MARKET SHARE",
+    "subtitle": "Decline since 1945",
+    "fmt": "{}%",
+    "points": [
+     60.0,
+     55.0,
+     50.0,
+     42.0,
+     35.0,
+     24.0
+    ],
+    "x_labels": [
+     "1945",
+     "1983"
+    ]
+   }
+  },
+  {
+   "say": "Meanwhile, its main rival had climbed to an 18% share of the market.",
+   "emotion": "tense",
+   "shot": {
+    "type": "stacks",
+    "title": "PEPSI RISING",
+    "subtitle": "The rival's market share",
+    "unit": 1,
+    "items": [
+     {
+      "label": "1950s",
+      "amount": 7.0
+     },
+     {
+      "label": "1983",
+      "amount": 18.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "Leadership decided to abandon 99 years of history for a sweeter recipe.",
+   "emotion": "determined",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "PROJECT KANSAS",
+    "name": "NEW FORMULA",
+    "display": "$0",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "99 YEARS",
+      "sub": "History discarded"
+     },
+     {
+      "label": "NEW TASTE",
+      "sub": "Sweeter profile"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They spent $4 million on research and conducted 190,000 blind taste tests.",
+   "emotion": "analytical",
+   "shot": {
+    "type": "receipt",
+    "store": "COKE RESEARCH",
+    "items": [
+     {
+      "label": "TASTE TESTS",
+      "value": "190,000"
+     },
+     {
+      "label": "R&D COSTS",
+      "value": "$4M"
+     }
+    ],
+    "total_label": "TOTAL",
+    "total_value": "$4M"
+   }
+  },
+  {
+   "say": "The data said New Coke would win, but it ignored human emotion.",
+   "emotion": "ominous",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "DATA MISSED",
+     "THE HUMAN",
+     "CONNECTION"
+    ],
+    "highlight": "CONNECTION"
+   }
+  },
+  {
+   "say": "After the launch, the company received 1,500 angry phone calls every day.",
+   "emotion": "overwhelmed",
+   "shot": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "CUSTOMER OUTRAGE",
+    "name": "DAILY CALLS",
+    "display": "1,500",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "HOTLINE",
+      "sub": "Constant complaints"
+     },
+     {
+      "label": "VOLUME",
+      "sub": "10x normal rate"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Protesters across America poured the new soda into the city sewers.",
+   "emotion": "chaotic",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PROTESTS",
+      "HIT THE",
+      "STREETS"
+     ],
+     "circle": "PROTESTS",
+     "sub": "Angry fans dump New Coke in public displays of rejection."
+    }
+   }
+  },
+  {
+   "say": "Desperate fans began selling old cases for as much as $30 each.",
+   "emotion": "surprised",
+   "shot": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "BLACK MARKET",
+    "name": "OLD STOCK",
+    "display": "$30.00",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "VINTAGE SODA",
+      "sub": "Original formula hoarding"
+     },
+     {
+      "label": "MARKUP",
+      "sub": "600% price spike"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The backlash was so intense that it threatened the company's entire future.",
+   "emotion": "fearful",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GIANT BRAND",
+      "FACES",
+      "REJECTION"
+     ],
+     "circle": "REJECTION",
+     "sub": "Corporate headquarters overwhelmed by national brand revolt."
+    }
+   }
+  },
+  {
+   "say": "After only 79 days, leadership surrendered and brought the original formula back.",
+   "emotion": "relieved",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "THE RETREAT",
+    "name": "SODA WAR",
+    "display": "",
+    "fill": 0.1,
+    "callouts": [
+     {
+      "label": "79 DAYS",
+      "sub": "Launch to surrender"
+     },
+     {
+      "label": "JULY 1985",
+      "sub": "Classic returns"
+     }
+    ]
+   }
+  },
+  {
+   "say": "By late 1985, the classic formula had 67% of sales versus 33%.",
+   "emotion": "triumphant",
+   "shot": {
+    "type": "bars",
+    "title": "DECEMBER 1985\nSALES SHARE",
+    "subtitle": "Classic vs New Coke",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "CLASSIC",
+      "value": 67.0
+     },
+     {
+      "label": "NEW",
+      "value": 33.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "You do not own your brand; your customers own the tradition.",
+   "emotion": "wise",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "THE CUSTOMERS",
+     "OWN THE",
+     "BRAND"
+    ],
+    "highlight": "OWN"
+   }
+  }
+ ],
+ "words": 152,
+ "angulo": "a product launch that almost killed a famous brand, and what the numbers said"
+}

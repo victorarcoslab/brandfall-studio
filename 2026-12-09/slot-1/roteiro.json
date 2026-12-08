@@ -1,256 +1,269 @@
 {
- "topic": "The fall of Blockbuster Video",
- "title": "Blockbuster's $300 Billion Mistake",
- "character": "The CEO",
- "retention_devices": "The peak is the comparison between the $50 million refusal and the $300 billion current valuation in beat 12. Re-hooks appear at the late fee reveal (beat 4) and the bankruptcy filing (beat 9).",
+ "topic": "Excite's refusal to buy Google",
+ "title": "The $750,000 Mistake: When Excite Rejected Google",
+ "character": "The CEO of Excite",
+ "retention_devices": "The peak occurs at beat 12 with the $2 trillion valuation reveal; re-hooks at beats 5 and 9 clarify the logic behind the failure.",
  "beats": [
   {
-   "say": "In 2000, Blockbuster rejected buying Netflix for $50 million.",
-   "emotion": "surprise",
+   "say": "In 1999, a CEO refused a $750,000 deal.",
+   "emotion": "shock",
    "shot": {
     "type": "news",
     "paper": {
      "headline": [
-      "BLOCKBUSTER",
-      "REJECTS OFFER",
-      "FOR NETFLIX"
+      "CEO REJECTS",
+      "CHEAP DEAL",
+      "FOR GOOGLE"
      ],
-     "circle": "REJECTS",
-     "sub": "CEO John Antioco laughs off the $50 million acquisition proposal."
+     "circle": "GOOGLE",
+     "sub": "In 1999, Excite turned down the chance to own the future."
     }
    }
   },
   {
-   "say": "At the time, the rental giant operated over 7,700 stores across the globe.",
-   "emotion": "confidence",
+   "say": "At the time, his company, Excite, was the web's second-largest portal.",
+   "emotion": "power",
    "shot": {
     "type": "bars",
-    "title": "GLOBAL\\NSTORES",
-    "subtitle": "Total retail locations",
-    "fmt": "{:,}",
+    "title": "1999 MARKET\nSHARE",
+    "subtitle": "Top Search Portals",
+    "fmt": "{}%",
     "items": [
      {
-      "label": "1995",
-      "value": 4500.0
+      "label": "Yahoo",
+      "value": 42.0
      },
      {
-      "label": "2000",
-      "value": 7700.0
+      "label": "Excite",
+      "value": 25.0
+     },
+     {
+      "label": "Other",
+      "value": 33.0
      }
     ],
     "hero": 1
    }
   },
   {
-   "say": "By 2004, the company reached its peak, generating $6 billion in annual revenue.",
-   "emotion": "success",
+   "say": "Two Stanford students offered to sell their new startup called Google.",
+   "emotion": "curiosity",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "ACQUISITION OFFER",
+    "name": "GOOGLE OFFER",
+    "display": "SIGNED",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Founders",
+      "sub": "Stanford Students"
+     },
+     {
+      "label": "Assets",
+      "sub": "Search Algorithm"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The founders initially asked for $1 million to sell the technology.",
+   "emotion": "serious",
+   "shot": {
+    "type": "stacks",
+    "title": "THE INITIAL PRICE",
+    "subtitle": "Founders' Asking Price",
+    "unit": 20000,
+    "items": [
+     {
+      "label": "Valuation",
+      "amount": 500000.0
+     },
+     {
+      "label": "Ask",
+      "amount": 1000000.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the CEO famously argued that the search was \"too good.\"",
+   "emotion": "confusion",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "THE SEARCH IS",
+     "TOO GOOD"
+    ],
+    "highlight": "GOOD"
+   }
+  },
+  {
+   "say": "He worried that finding answers too fast would hurt ad revenue.",
+   "emotion": "cynical",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "TIME ON SITE",
+    "name": "USERS",
+    "display": "0:45",
+    "fill": 0.1,
+    "callouts": [
+     {
+      "label": "Low Retention",
+      "sub": "Users Leave Faster"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If users left the site quickly, they wouldn't see enough advertisements.",
+   "emotion": "greed",
    "shot": {
     "type": "line",
-    "title": "ANNUAL REVENUE",
-    "subtitle": "In billions of dollars",
+    "title": "AD VIEW TARGET",
+    "subtitle": "Impact of Search Speed",
     "fmt": "${:,}",
     "points": [
-     4000000000.0,
-     5000000000.0,
-     5900000000.0,
-     6050000000.0
+     100.0,
+     80.0,
+     60.0,
+     40.0,
+     20.0,
+     10.0
     ],
     "x_labels": [
-     "2000",
+     "Slow",
+     "Fast"
+    ]
+   }
+  },
+  {
+   "say": "The students even dropped their price to $750,000 to settle.",
+   "emotion": "hopeful",
+   "shot": {
+    "type": "stacks",
+    "title": "FINAL OFFER",
+    "subtitle": "Discounted Price",
+    "unit": 20000,
+    "items": [
+     {
+      "label": "Original",
+      "amount": 1000000.0
+     },
+     {
+      "label": "Reduced",
+      "amount": 750000.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "Still, the deal was rejected, and the founders kept their equity.",
+   "emotion": "regret",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "DEAL FALLS",
+      "THROUGH FOR",
+      "GOOGLE TECH"
+     ],
+     "circle": "FALLS",
+     "sub": "Excite chooses to focus on its portal business instead."
+    }
+   }
+  },
+  {
+   "say": "By 2004, Google went public with a massive $23 billion valuation.",
+   "emotion": "triumph",
+   "shot": {
+    "type": "line",
+    "title": "GOOGLE GROWTH",
+    "subtitle": "Market Cap in Billions",
+    "fmt": "${:,}",
+    "points": [
+     1.0,
+     5.0,
+     12.0,
+     18.0,
+     23.0
+    ],
+    "x_labels": [
+     "1999",
      "2004"
     ]
    }
   },
   {
-   "say": "But customers hated the $800 million that the company collected in late fees.",
-   "emotion": "frustration",
-   "shot": {
-    "type": "receipt",
-    "store": "BLOCKBUSTER",
-    "items": [
-     {
-      "label": "Movie Rental",
-      "value": "$4.00"
-     },
-     {
-      "label": "Late Fee",
-      "value": "$15.00"
-     },
-     {
-      "label": "Popcorn",
-      "value": "$3.50"
-     }
-    ],
-    "total_label": "TOTAL",
-    "total_value": "$22.50"
-   }
-  },
-  {
-   "say": "The CEO famously dismissed Netflix as a \"very small niche business\" that year.",
-   "emotion": "arrogance",
-   "shot": {
-    "type": "quote",
-    "lines": [
-     "VERY SMALL",
-     "NICHE BUSINESS"
-    ],
-    "highlight": "NICHE"
-   }
-  },
-  {
-   "say": "But time was running out as customers shifted to a new subscription model.",
-   "emotion": "tension",
+   "say": "While Google soared, Excite’s parent company filed for bankruptcy in 2001.",
+   "emotion": "sadness",
    "shot": {
     "type": "objeto",
-    "object": "hourglass",
-    "title": "THE RENTAL ERA",
-    "name": "TIME",
-    "display": "",
-    "fill": 0.2,
+    "object": "paycheck",
+    "title": "FINAL FILING",
+    "name": "AT HOME CORP",
+    "display": "$0.00",
+    "fill": 0.6,
     "callouts": [
      {
-      "label": "RETAIL TRAFFIC",
-      "sub": "Falling rapidly"
+      "label": "Status",
+      "sub": "Bankrupt"
      },
      {
-      "label": "STREAMING",
-      "sub": "The new standard"
+      "label": "Year",
+      "sub": "2001"
      }
     ]
    }
   },
   {
-   "say": "By 2005, Netflix reached 4.2 million subscribers while Blockbuster’s massive debt started growing.",
-   "emotion": "worry",
-   "shot": {
-    "type": "bars",
-    "title": "NETFLIX USERS",
-    "subtitle": "Paid subscribers",
-    "fmt": "{:,}",
-    "items": [
-     {
-      "label": "2003",
-      "value": 1500000.0
-     },
-     {
-      "label": "2005",
-      "value": 4200000.0
-     }
-    ],
-    "hero": 1
-   }
-  },
-  {
-   "say": "Instead of buying the future, Blockbuster paid out $900 million in special dividends.",
-   "emotion": "regret",
-   "shot": {
-    "type": "stacks",
-    "title": "CASH OUTFLOW",
-    "subtitle": "2004 Special Dividends",
-    "unit": 10000000.0,
-    "items": [
-     {
-      "label": "RESERVES",
-      "amount": 100000000.0
-     },
-     {
-      "label": "DIVIDEND",
-      "amount": 900000000.0
-     }
-    ]
-   }
-  },
-  {
-   "say": "By 2010, the company faced $1.1 billion in debt and filed for bankruptcy.",
-   "emotion": "failure",
-   "shot": {
-    "type": "objeto",
-    "object": "calculator",
-    "title": "FINAL BALANCE",
-    "name": "DEBT",
-    "display": "$1.1B",
-    "fill": 1.0,
-    "callouts": [
-     {
-      "label": "LIQUIDITY",
-      "sub": "Zero"
-     },
-     {
-      "label": "STATUS",
-      "sub": "Chapter 11"
-     }
-    ]
-   }
-  },
-  {
-   "say": "That same year, Netflix revenue surged to $2.1 billion as streaming took over.",
-   "emotion": "victory",
-   "shot": {
-    "type": "line",
-    "title": "NETFLIX REVENUE",
-    "subtitle": "In billions of dollars",
-    "fmt": "${:,}",
-    "points": [
-     500000000.0,
-     1200000000.0,
-     1670000000.0,
-     2160000000.0
-    ],
-    "x_labels": [
-     "2004",
-     "2010"
-    ]
-   }
-  },
-  {
-   "say": "The $50 million offer they refused became the most expensive mistake in history.",
-   "emotion": "disbelief",
-   "shot": {
-    "type": "objeto",
-    "object": "envelope",
-    "title": "THE 2000 OFFER",
-    "name": "NETFLIX",
-    "display": "$0",
-    "fill": 1.0,
-    "callouts": [
-     {
-      "label": "PRICE",
-      "sub": "$50,000,000"
-     },
-     {
-      "label": "DECISION",
-      "sub": "Rejected"
-     }
-    ]
-   }
-  },
-  {
-   "say": "Today, Netflix is worth $300 billion, while only one Blockbuster store survives.",
+   "say": "Today, Google's parent company, Alphabet, is worth about $2 trillion.",
    "emotion": "awe",
    "shot": {
     "type": "quote",
     "lines": [
-     "Netflix is",
-     "worth $300",
-     "billion"
+     "is worth about",
+     "$2 trillion"
     ],
-    "highlight": "$300"
+    "highlight": "$2"
    }
   },
   {
-   "say": "Protecting your current success can eventually destroy your entire future.",
-   "emotion": "wisdom",
+   "say": "That single refusal in 1999 cost the company nearly $2 trillion.",
+   "emotion": "finality",
+   "shot": {
+    "type": "receipt",
+    "store": "THE COST",
+    "items": [
+     {
+      "label": "Google Value",
+      "value": "$2.0T"
+     },
+     {
+      "label": "1999 Offer",
+      "value": "$750k"
+     }
+    ],
+    "total_label": "LOST",
+    "total_value": "$2.0T"
+   }
+  },
+  {
+   "say": "Efficiency is a threat only to a broken business model.",
+   "emotion": "enlightenment",
    "shot": {
     "type": "quote",
     "lines": [
-     "ADAPT OR",
-     "BECOME",
-     "HISTORY"
+     "EFFICIENCY IS",
+     "A THREAT TO",
+     "BROKEN MODELS"
     ],
-    "highlight": "HISTORY"
+    "highlight": "MODELS"
    }
   }
  ],
- "words": 161,
+ "words": 148,
  "angulo": "a market leader that refused to change and the offer or idea it turned down"
 }

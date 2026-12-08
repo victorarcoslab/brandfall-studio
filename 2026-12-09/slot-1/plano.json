@@ -2,290 +2,306 @@
  "day": "2026-12-09",
  "slot": 1,
  "fps": 24,
- "total": 74.63,
+ "total": 73.327,
  "shots": [
   {
    "i": 0,
    "start": 0.0,
-   "end": 4.901,
+   "end": 6.135,
    "spec": {
     "type": "news",
     "paper": {
      "headline": [
-      "BLOCKBUSTER",
-      "REJECTS OFFER",
-      "FOR NETFLIX"
+      "CEO REJECTS",
+      "CHEAP DEAL",
+      "FOR GOOGLE"
      ],
-     "circle": "REJECTS",
-     "sub": "CEO John Antioco laughs off the $50 million acquisition proposal."
+     "circle": "GOOGLE",
+     "sub": "In 1999, Excite turned down the chance to own the future."
     },
-    "frames": 118,
+    "frames": 147,
     "seed": 0
    }
   },
   {
    "i": 1,
-   "start": 4.901,
-   "end": 10.934,
+   "start": 6.135,
+   "end": 11.247,
    "spec": {
     "type": "bars",
-    "title": "GLOBAL\\NSTORES",
-    "subtitle": "Total retail locations",
-    "fmt": "{:,}",
+    "title": "1999 MARKET\nSHARE",
+    "subtitle": "Top Search Portals",
+    "fmt": "{}%",
     "items": [
      {
-      "label": "1995",
-      "value": 4500.0
+      "label": "Yahoo",
+      "value": 42.0
      },
      {
-      "label": "2000",
-      "value": 7700.0
+      "label": "Excite",
+      "value": 25.0
+     },
+     {
+      "label": "Other",
+      "value": 33.0
      }
     ],
     "hero": 1,
-    "frames": 145,
+    "frames": 123,
     "seed": 0
    }
   },
   {
    "i": 2,
-   "start": 10.934,
-   "end": 17.244,
+   "start": 11.247,
+   "end": 15.991,
    "spec": {
-    "type": "line",
-    "title": "ANNUAL REVENUE",
-    "subtitle": "In billions of dollars",
-    "fmt": "${:,}",
-    "points": [
-     4000000000.0,
-     5000000000.0,
-     5900000000.0,
-     6050000000.0
+    "type": "objeto",
+    "object": "envelope",
+    "title": "ACQUISITION OFFER",
+    "name": "GOOGLE OFFER",
+    "display": "SIGNED",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Founders",
+      "sub": "Stanford Students"
+     },
+     {
+      "label": "Assets",
+      "sub": "Search Algorithm"
+     }
     ],
-    "x_labels": [
-     "2000",
-     "2004"
-    ],
-    "frames": 151,
-    "seed": 0
+    "frames": 114,
+    "seed": 2
    }
   },
   {
    "i": 3,
-   "start": 17.244,
-   "end": 23.001,
+   "start": 15.991,
+   "end": 21.198,
    "spec": {
-    "type": "receipt",
-    "store": "BLOCKBUSTER",
+    "type": "stacks",
+    "title": "THE INITIAL PRICE",
+    "subtitle": "Founders' Asking Price",
+    "unit": 20000,
     "items": [
      {
-      "label": "Movie Rental",
-      "value": "$4.00"
+      "label": "Valuation",
+      "amount": 500000.0
      },
      {
-      "label": "Late Fee",
-      "value": "$15.00"
-     },
-     {
-      "label": "Popcorn",
-      "value": "$3.50"
+      "label": "Ask",
+      "amount": 1000000.0
      }
     ],
-    "total_label": "TOTAL",
-    "total_value": "$22.50",
-    "frames": 138,
+    "frames": 125,
     "seed": 0
    }
   },
   {
    "i": 4,
-   "start": 23.001,
-   "end": 28.316,
+   "start": 21.198,
+   "end": 25.317,
    "spec": {
     "type": "quote",
     "lines": [
-     "VERY SMALL",
-     "NICHE BUSINESS"
+     "THE SEARCH IS",
+     "TOO GOOD"
     ],
-    "highlight": "NICHE",
-    "frames": 128,
+    "highlight": "GOOD",
+    "frames": 99,
     "seed": 0
    }
   },
   {
    "i": 5,
-   "start": 28.316,
-   "end": 32.864,
+   "start": 25.317,
+   "end": 29.684,
    "spec": {
     "type": "objeto",
     "object": "hourglass",
-    "title": "THE RENTAL ERA",
-    "name": "TIME",
-    "display": "",
-    "fill": 0.2,
+    "title": "TIME ON SITE",
+    "name": "USERS",
+    "display": "0:45",
+    "fill": 0.1,
     "callouts": [
      {
-      "label": "RETAIL TRAFFIC",
-      "sub": "Falling rapidly"
-     },
-     {
-      "label": "STREAMING",
-      "sub": "The new standard"
+      "label": "Low Retention",
+      "sub": "Users Leave Faster"
      }
     ],
-    "frames": 109,
+    "frames": 105,
     "seed": 5
    }
   },
   {
    "i": 6,
-   "start": 32.864,
-   "end": 39.977,
+   "start": 29.684,
+   "end": 34.24,
    "spec": {
-    "type": "bars",
-    "title": "NETFLIX USERS",
-    "subtitle": "Paid subscribers",
-    "fmt": "{:,}",
-    "items": [
-     {
-      "label": "2003",
-      "value": 1500000.0
-     },
-     {
-      "label": "2005",
-      "value": 4200000.0
-     }
+    "type": "line",
+    "title": "AD VIEW TARGET",
+    "subtitle": "Impact of Search Speed",
+    "fmt": "${:,}",
+    "points": [
+     100.0,
+     80.0,
+     60.0,
+     40.0,
+     20.0,
+     10.0
     ],
-    "hero": 1,
-    "frames": 171,
+    "x_labels": [
+     "Slow",
+     "Fast"
+    ],
+    "frames": 109,
     "seed": 0
    }
   },
   {
    "i": 7,
-   "start": 39.977,
-   "end": 46.0,
+   "start": 34.24,
+   "end": 40.032,
    "spec": {
     "type": "stacks",
-    "title": "CASH OUTFLOW",
-    "subtitle": "2004 Special Dividends",
-    "unit": 10000000.0,
+    "title": "FINAL OFFER",
+    "subtitle": "Discounted Price",
+    "unit": 20000,
     "items": [
      {
-      "label": "RESERVES",
-      "amount": 100000000.0
+      "label": "Original",
+      "amount": 1000000.0
      },
      {
-      "label": "DIVIDEND",
-      "amount": 900000000.0
+      "label": "Reduced",
+      "amount": 750000.0
      }
     ],
-    "frames": 145,
+    "frames": 139,
     "seed": 0
    }
   },
   {
    "i": 8,
-   "start": 46.0,
-   "end": 51.818,
+   "start": 40.032,
+   "end": 44.425,
    "spec": {
-    "type": "objeto",
-    "object": "calculator",
-    "title": "FINAL BALANCE",
-    "name": "DEBT",
-    "display": "$1.1B",
-    "fill": 1.0,
-    "callouts": [
-     {
-      "label": "LIQUIDITY",
-      "sub": "Zero"
-     },
-     {
-      "label": "STATUS",
-      "sub": "Chapter 11"
-     }
-    ],
-    "frames": 140,
-    "seed": 8
+    "type": "news",
+    "paper": {
+     "headline": [
+      "DEAL FALLS",
+      "THROUGH FOR",
+      "GOOGLE TECH"
+     ],
+     "circle": "FALLS",
+     "sub": "Excite chooses to focus on its portal business instead."
+    },
+    "frames": 105,
+    "seed": 0
    }
   },
   {
    "i": 9,
-   "start": 51.818,
-   "end": 57.502,
+   "start": 44.425,
+   "end": 50.836,
    "spec": {
     "type": "line",
-    "title": "NETFLIX REVENUE",
-    "subtitle": "In billions of dollars",
+    "title": "GOOGLE GROWTH",
+    "subtitle": "Market Cap in Billions",
     "fmt": "${:,}",
     "points": [
-     500000000.0,
-     1200000000.0,
-     1670000000.0,
-     2160000000.0
+     1.0,
+     5.0,
+     12.0,
+     18.0,
+     23.0
     ],
     "x_labels": [
-     "2004",
-     "2010"
+     "1999",
+     "2004"
     ],
-    "frames": 136,
+    "frames": 154,
     "seed": 0
    }
   },
   {
    "i": 10,
-   "start": 57.502,
-   "end": 63.098,
+   "start": 50.836,
+   "end": 56.614,
    "spec": {
     "type": "objeto",
-    "object": "envelope",
-    "title": "THE 2000 OFFER",
-    "name": "NETFLIX",
-    "display": "$0",
-    "fill": 1.0,
+    "object": "paycheck",
+    "title": "FINAL FILING",
+    "name": "AT HOME CORP",
+    "display": "$0.00",
+    "fill": 0.6,
     "callouts": [
      {
-      "label": "PRICE",
-      "sub": "$50,000,000"
+      "label": "Status",
+      "sub": "Bankrupt"
      },
      {
-      "label": "DECISION",
-      "sub": "Rejected"
+      "label": "Year",
+      "sub": "2001"
      }
     ],
-    "frames": 134,
+    "frames": 139,
     "seed": 10
    }
   },
   {
    "i": 11,
-   "start": 63.098,
-   "end": 69.003,
+   "start": 56.614,
+   "end": 61.979,
    "spec": {
     "type": "quote",
     "lines": [
-     "Netflix is",
-     "worth $300",
-     "billion"
+     "is worth about",
+     "$2 trillion"
     ],
-    "highlight": "$300",
-    "frames": 142,
+    "highlight": "$2",
+    "frames": 129,
     "seed": 0
    }
   },
   {
    "i": 12,
-   "start": 69.003,
-   "end": 74.63,
+   "start": 61.979,
+   "end": 68.125,
+   "spec": {
+    "type": "receipt",
+    "store": "THE COST",
+    "items": [
+     {
+      "label": "Google Value",
+      "value": "$2.0T"
+     },
+     {
+      "label": "1999 Offer",
+      "value": "$750k"
+     }
+    ],
+    "total_label": "LOST",
+    "total_value": "$2.0T",
+    "frames": 148,
+    "seed": 0
+   }
+  },
+  {
+   "i": 13,
+   "start": 68.125,
+   "end": 73.327,
    "spec": {
     "type": "quote",
     "lines": [
-     "ADAPT OR",
-     "BECOME",
-     "HISTORY"
+     "EFFICIENCY IS",
+     "A THREAT TO",
+     "BROKEN MODELS"
     ],
-    "highlight": "HISTORY",
-    "frames": 135,
+    "highlight": "MODELS",
+    "frames": 125,
     "seed": 0
    }
   }

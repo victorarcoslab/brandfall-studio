@@ -1,0 +1,278 @@
+{
+ "topic": "Hertz Bankruptcy and Recovery",
+ "title": "The $19 Billion Car Crash",
+ "character": "Hertz, Rental Company",
+ "retention_devices": "The peak is the May 2020 bankruptcy filing. Re-hooks occur at the global travel shutdown and the unexpected 2021 recovery.",
+ "beats": [
+  {
+   "say": "In 2020, a $19 billion debt pile crushed Hertz.",
+   "emotion": "Shock",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "HERTZ FILES",
+      "FOR",
+      "BANKRUPTCY"
+     ],
+     "circle": "BANKRUPTCY",
+     "sub": "Iconic rental company collapses under $19 billion debt."
+    }
+   }
+  },
+  {
+   "say": "The company built a global empire with over 10,000 rental locations.",
+   "emotion": "Scale",
+   "shot": {
+    "type": "bars",
+    "title": "GLOBAL SCALE\nLOCATIONS",
+    "subtitle": "A century of expansion",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "USA",
+      "value": 3000.0
+     },
+     {
+      "label": "Global",
+      "value": 7200.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "To buy 700,000 cars, it borrowed billions, using the fleet as collateral.",
+   "emotion": "Greed",
+   "shot": {
+    "type": "stacks",
+    "title": "Borrowed Growth",
+    "subtitle": "The cost of a 700,000 car",
+    "unit": 211111111.1111111,
+    "items": [
+     {
+      "label": "Equity",
+      "amount": 2000000000.0
+     },
+     {
+      "label": "Debt",
+      "amount": 19000000000.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "By 2019, revenue reached $9.2 billion, but the debt was growing faster.",
+   "emotion": "Growth",
+   "shot": {
+    "type": "line",
+    "title": "Annual Revenue",
+    "subtitle": "Peaking before the crash",
+    "fmt": "${:,}",
+    "points": [
+     8800000000.0,
+     9500000000.0,
+     9200000000.0,
+     5200000000.0
+    ],
+    "x_labels": [
+     "2017",
+     "2020"
+    ]
+   }
+  },
+  {
+   "say": "The math was simple: as long as people traveled, interest was manageable.",
+   "emotion": "Logic",
+   "shot": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "Interest Math",
+    "name": "HERTZ",
+    "display": "$9.2B",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Revenue 2019",
+      "sub": "Fueling the debt payments"
+     },
+     {
+      "label": "Fixed Costs",
+      "sub": "Billions in overhead"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But in March 2020, global travel came to a sudden, absolute standstill.",
+   "emotion": "Panic",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GLOBAL TRAVEL",
+      "COMES TO",
+      "A HALT"
+     ],
+     "circle": "HALT",
+     "sub": "Pandemic grounds flights and empties rental lots worldwide."
+    }
+   }
+  },
+  {
+   "say": "Revenue plummeted as airport rentals vanished almost overnight in April 2020.",
+   "emotion": "Shock",
+   "shot": {
+    "type": "bars",
+    "title": "AIRPORT RENT\nVOLUME",
+    "subtitle": "April 2020 versus normal",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "Normal",
+      "value": 100.0
+     },
+     {
+      "label": "April",
+      "value": 10.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Then the real crisis hit: the market value of used cars crashed.",
+   "emotion": "Dread",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "Asset Value",
+    "name": "RESALE",
+    "display": "",
+    "fill": 0.2,
+    "callouts": [
+     {
+      "label": "Used Market",
+      "sub": "Prices falling rapidly"
+     },
+     {
+      "label": "Collateral",
+      "sub": "Fleet value evaporates"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lenders demanded immediate cash payments because their collateral was losing value.",
+   "emotion": "Pressure",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "THE BILL",
+     "IS DUE",
+     "NOW"
+    ],
+    "highlight": "DUE"
+   }
+  },
+  {
+   "say": "Hertz needed $400 million by May 2020, but the accounts were empty.",
+   "emotion": "Despair",
+   "shot": {
+    "type": "stacks",
+    "title": "Missed Payment",
+    "subtitle": "The May 2020 deadline",
+    "unit": 4444444.444444444,
+    "items": [
+     {
+      "label": "Cash",
+      "amount": 50000000.0
+     },
+     {
+      "label": "Required",
+      "amount": 400000000.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "On May 22, 2020, the company finally filed for Chapter 11 bankruptcy protection.",
+   "emotion": "Chaos",
+   "shot": {
+    "type": "line",
+    "title": "Share Price",
+    "subtitle": "The 2020 collapse",
+    "fmt": "${:,}",
+    "points": [
+     20.0,
+     15.0,
+     7.0,
+     3.0,
+     1.0
+    ],
+    "x_labels": [
+     "Feb",
+     "May"
+    ]
+   }
+  },
+  {
+   "say": "Its stock price crashed from about $20 in February 2020 to 56 cents.",
+   "emotion": "Crisis",
+   "shot": {
+    "type": "bars",
+    "title": "STOCK PRICE\n2020",
+    "subtitle": "From high to penny stock",
+    "fmt": "${:,}",
+    "items": [
+     {
+      "label": "Feb",
+      "value": 20.0
+     },
+     {
+      "label": "Jun",
+      "value": 1.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Surprisingly, a 2021 used-car boom allowed the company to pay everyone back.",
+   "emotion": "Relief",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "Bankruptcy Exit",
+    "name": "RECOVERY",
+    "display": "PAID",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Used Car Boom",
+      "sub": "Asset values soared"
+     },
+     {
+      "label": "Creditors Paid",
+      "sub": "Full recovery in 2021"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Debt is a powerful tool until the world stops moving.",
+   "emotion": "Insight",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "DEBT IS",
+     "A TOOL",
+     "NOT A SHIELD"
+    ],
+    "highlight": "TOOL"
+   }
+  }
+ ],
+ "words": 162,
+ "angulo": "a company that grew too fast on debt, and the year the bill arrived"
+}

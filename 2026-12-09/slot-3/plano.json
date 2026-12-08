@@ -1,0 +1,292 @@
+{
+ "day": "2026-12-09",
+ "slot": 3,
+ "fps": 24,
+ "total": 74.114,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.235,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "COKE KILLS",
+      "LEGENDARY",
+      "FORMULA"
+     ],
+     "circle": "KILLS",
+     "sub": "The company abandons its 99-year-old recipe for a sweeter taste."
+    },
+    "frames": 126,
+    "seed": 167
+   }
+  },
+  {
+   "i": 1,
+   "start": 5.235,
+   "end": 11.877,
+   "spec": {
+    "type": "line",
+    "title": "MARKET SHARE",
+    "subtitle": "Decline since 1945",
+    "fmt": "{}%",
+    "points": [
+     60.0,
+     55.0,
+     50.0,
+     42.0,
+     35.0,
+     24.0
+    ],
+    "x_labels": [
+     "1945",
+     "1983"
+    ],
+    "frames": 159,
+    "seed": 167
+   }
+  },
+  {
+   "i": 2,
+   "start": 11.877,
+   "end": 17.065,
+   "spec": {
+    "type": "stacks",
+    "title": "PEPSI RISING",
+    "subtitle": "The rival's market share",
+    "unit": 1,
+    "items": [
+     {
+      "label": "1950s",
+      "amount": 7.0
+     },
+     {
+      "label": "1983",
+      "amount": 18.0
+     }
+    ],
+    "frames": 125,
+    "seed": 167
+   }
+  },
+  {
+   "i": 3,
+   "start": 17.065,
+   "end": 22.674,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "PROJECT KANSAS",
+    "name": "NEW FORMULA",
+    "display": "$0",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "99 YEARS",
+      "sub": "History discarded"
+     },
+     {
+      "label": "NEW TASTE",
+      "sub": "Sweeter profile"
+     }
+    ],
+    "frames": 135,
+    "seed": 170
+   }
+  },
+  {
+   "i": 4,
+   "start": 22.674,
+   "end": 29.663,
+   "spec": {
+    "type": "receipt",
+    "store": "COKE RESEARCH",
+    "items": [
+     {
+      "label": "TASTE TESTS",
+      "value": "190,000"
+     },
+     {
+      "label": "R&D COSTS",
+      "value": "$4M"
+     }
+    ],
+    "total_label": "TOTAL",
+    "total_value": "$4M",
+    "frames": 168,
+    "seed": 167
+   }
+  },
+  {
+   "i": 5,
+   "start": 29.663,
+   "end": 34.028,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "DATA MISSED",
+     "THE HUMAN",
+     "CONNECTION"
+    ],
+    "highlight": "CONNECTION",
+    "frames": 105,
+    "seed": 167
+   }
+  },
+  {
+   "i": 6,
+   "start": 34.028,
+   "end": 40.215,
+   "spec": {
+    "type": "objeto",
+    "object": "calculator",
+    "title": "CUSTOMER OUTRAGE",
+    "name": "DAILY CALLS",
+    "display": "1,500",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "HOTLINE",
+      "sub": "Constant complaints"
+     },
+     {
+      "label": "VOLUME",
+      "sub": "10x normal rate"
+     }
+    ],
+    "frames": 148,
+    "seed": 173
+   }
+  },
+  {
+   "i": 7,
+   "start": 40.215,
+   "end": 45.129,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "PROTESTS",
+      "HIT THE",
+      "STREETS"
+     ],
+     "circle": "PROTESTS",
+     "sub": "Angry fans dump New Coke in public displays of rejection."
+    },
+    "frames": 118,
+    "seed": 167
+   }
+  },
+  {
+   "i": 8,
+   "start": 45.129,
+   "end": 50.66,
+   "spec": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "BLACK MARKET",
+    "name": "OLD STOCK",
+    "display": "$30.00",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "VINTAGE SODA",
+      "sub": "Original formula hoarding"
+     },
+     {
+      "label": "MARKUP",
+      "sub": "600% price spike"
+     }
+    ],
+    "frames": 133,
+    "seed": 175
+   }
+  },
+  {
+   "i": 9,
+   "start": 50.66,
+   "end": 55.792,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "GIANT BRAND",
+      "FACES",
+      "REJECTION"
+     ],
+     "circle": "REJECTION",
+     "sub": "Corporate headquarters overwhelmed by national brand revolt."
+    },
+    "frames": 123,
+    "seed": 167
+   }
+  },
+  {
+   "i": 10,
+   "start": 55.792,
+   "end": 61.797,
+   "spec": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "THE RETREAT",
+    "name": "SODA WAR",
+    "display": "",
+    "fill": 0.1,
+    "callouts": [
+     {
+      "label": "79 DAYS",
+      "sub": "Launch to surrender"
+     },
+     {
+      "label": "JULY 1985",
+      "sub": "Classic returns"
+     }
+    ],
+    "frames": 144,
+    "seed": 177
+   }
+  },
+  {
+   "i": 11,
+   "start": 61.797,
+   "end": 69.25,
+   "spec": {
+    "type": "bars",
+    "title": "DECEMBER 1985\nSALES SHARE",
+    "subtitle": "Classic vs New Coke",
+    "fmt": "{}%",
+    "items": [
+     {
+      "label": "CLASSIC",
+      "value": 67.0
+     },
+     {
+      "label": "NEW",
+      "value": 33.0
+     }
+    ],
+    "hero": 0,
+    "frames": 179,
+    "seed": 167
+   }
+  },
+  {
+   "i": 12,
+   "start": 69.25,
+   "end": 74.114,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "THE CUSTOMERS",
+     "OWN THE",
+     "BRAND"
+    ],
+    "highlight": "OWN",
+    "frames": 117,
+    "seed": 167
+   }
+  }
+ ]
+}
