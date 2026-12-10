@@ -1,0 +1,37 @@
+{
+ "nome": "Brandfall",
+ "nicho": "how giant companies rose, fell and what they missed",
+ "formato": "one real, well-documented company rise or fall (or a near-death comeback) with the key year, the key number and the one decision that changed everything. Company names as plain text, no logos.",
+ "cenas": [
+  "building",
+  "chart",
+  "number",
+  "stack",
+  "versus",
+  "timer",
+  "map",
+  "react",
+  "think"
+ ],
+ "props": [
+  "crown",
+  "trophy",
+  "moneybag",
+  "phone",
+  "card",
+  "car",
+  "plane",
+  "gear",
+  "bulb",
+  "house"
+ ],
+ "categoria": 27,
+ "hashtags": [
+  "#business",
+  "#companies",
+  "#brandfall"
+ ],
+ "ideias": "Examples of the kind: Blockbuster and Netflix, Kodak's digital camera, Nokia.",
+ "voz": "am_michael",
+ "evitar": []
+}
