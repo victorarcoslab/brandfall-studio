@@ -32,6 +32,53 @@
   "#brandfall"
  ],
  "ideias": "Examples of the kind: Blockbuster and Netflix, Kodak's digital camera, Nokia.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "am_onyx",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#E9EEF5",
+   "wall": "#DEE5EF",
+   "floor": "#C3CEDD",
+   "capHi": "#4FC3F7",
+   "hair": "#4A4A4A",
+   "hairHi": "#6A6A6A",
+   "pants": "#1F2A44",
+   "pantsShade": "#18213A",
+   "cyan": "#4FC3F7"
+  },
+  "host": {
+   "hair": "short",
+   "glasses": true
+  },
+  "salas": [
+   "board",
+   "plain"
+  ],
+  "capY": 1400,
+  "acentos": [
+   {
+    "shirt": "#1F2A44",
+    "shirtShade": "#18213A"
+   },
+   {
+    "shirt": "#5A2A2A",
+    "shirtShade": "#482121"
+   },
+   {
+    "shirt": "#2A4A3A",
+    "shirtShade": "#213B2E"
+   }
+  ],
+  "musica": {
+   "tipo": "bed",
+   "bpm": [
+    90,
+    98
+   ],
+   "tons": [
+    -3,
+    -1
+   ]
+  }
+ }
 }
