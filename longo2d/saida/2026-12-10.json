@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-10",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-10T00:20:31+00:00",
+ "title": "How Blockbuster Lost $800 Million to Late Fee Addiction",
+ "topic": "How reliance on friction-based revenue destroyed Blockbuster Video",
+ "duration": 799.5,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "190.00: The 'PENALTY' graphic on the right side of the comparison is cut off by the frame edge.",
+   "410.00: The 'DIGITAL SERVICE' box is empty, appearing as a broken or missing asset.",
+   "730.00: The dotted line on the map ends in the middle of the Atlantic Ocean, which contradicts the 'Tourists travel from' context."
+  ]
+ },
+ "words": 1823,
+ "minutos_de_maquina": 41.4,
+ "video_id": "7gbSDwQsImc",
+ "url": "https://youtu.be/7gbSDwQsImc",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
