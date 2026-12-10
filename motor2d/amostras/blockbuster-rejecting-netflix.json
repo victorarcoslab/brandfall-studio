@@ -1,0 +1,334 @@
+{
+ "visual": {
+  "palette": {
+   "bg": "#E9EEF5",
+   "wall": "#DEE5EF",
+   "floor": "#C3CEDD",
+   "capHi": "#4FC3F7",
+   "hair": "#4A4A4A",
+   "hairHi": "#6A6A6A",
+   "pants": "#1F2A44",
+   "pantsShade": "#18213A",
+   "cyan": "#4FC3F7",
+   "shirt": "#1F2A44",
+   "shirtShade": "#18213A"
+  },
+  "host": {
+   "hair": "short",
+   "glasses": true,
+   "room": "board"
+  },
+  "capY": 1400
+ },
+ "music": "bed",
+ "tom": -1,
+ "bpm": 90,
+ "title": "Why Blockbuster Laughed at Buying Netflix for $50M",
+ "topic": "Blockbuster rejecting Netflix",
+ "voice": "am_onyx",
+ "description": "In 2000, Netflix offered to sell itself to Blockbuster for just fifty million dollars. Here is why Blockbuster laughed them out of the room and how it doomed their empire.",
+ "tags": [
+  "blockbuster",
+  "netflix history",
+  "brand fall",
+  "business failure",
+  "blockbuster bankruptcy",
+  "john antioco",
+  "reed hastings",
+  "business documentary",
+  "startup stories"
+ ],
+ "speed": 1.05,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "sources": [
+  "Marc Randolph, That Will Never Work: The Birth of Netflix and the Amazing Life of an Idea (Little, Brown and Company, 2019)",
+  "Los Angeles Times, Blockbuster files for Chapter 11 bankruptcy protection (September 23, 2010)"
+ ],
+ "lines": [
+  {
+   "text": "Why did the world's biggest video chain vanish?",
+   "caps": "WHY DID *THE | WORLD'S *BIGGEST | VIDEO *CHAIN | *VANISH?",
+   "scene": {
+    "type": "hook",
+    "prop": "crown",
+    "action": "show",
+    "on": "vanish"
+   }
+  },
+  {
+   "text": "In two thousand, Blockbuster ruled movie entertainment.",
+   "caps": "IN TWO *THOUSAND | BLOCKBUSTER *RULED | MOVIE *ENTERTAINMENT",
+   "scene": {
+    "type": "building",
+    "prop": "house",
+    "label": "BLOCKBUSTER",
+    "effect": "up",
+    "on": "ruled"
+   }
+  },
+  {
+   "text": "They owned nine thousand stores across the globe,",
+   "caps": "THEY *OWNED | NINE *THOUSAND | STORES *ACROSS | THE *GLOBE",
+   "scene": {
+    "type": "map",
+    "prop": "globe",
+    "where": "center",
+    "big": "9,000",
+    "label": "GLOBAL STORES",
+    "on": "stores"
+   }
+  },
+  {
+   "text": "pulling in billions from VHS tapes and DVDs.",
+   "caps": "PULLING IN *BILLIONS | FROM VHS *TAPES | AND *DVDS",
+   "scene": {
+    "type": "stack",
+    "prop": "card",
+    "big": "$6B",
+    "label": "TOTAL SALES",
+    "on": "billions"
+   }
+  },
+  {
+   "text": "But a massive chunk of their revenue",
+   "caps": "BUT A *MASSIVE | CHUNK OF *THEIR | *REVENUE",
+   "scene": {
+    "type": "clue",
+    "prop": "magnifier",
+    "label": "SECRET PROFIT",
+    "on": "chunk"
+   }
+  },
+  {
+   "text": "came from something every single customer hated:",
+   "caps": "CAME FROM *SOMETHING | EVERY SINGLE *CUSTOMER | *HATED",
+   "scene": {
+    "type": "react",
+    "mood": "shock",
+    "label": "OH NO!",
+    "on": "hated"
+   }
+  },
+  {
+   "text": "punishing late fees on overdue movies!",
+   "caps": "PUNISHING *LATE | FEES ON *OVERDUE | *MOVIES",
+   "scene": {
+    "type": "timer",
+    "prop": "clock",
+    "labels": [
+     "DUE TODAY",
+     "OVERDUE!"
+    ],
+    "exit": false,
+    "on": "late"
+   }
+  },
+  {
+   "text": "In fact, penalties generated eight hundred million dollars yearly.",
+   "caps": "IN FACT, *PENALTIES | GENERATED EIGHT *HUNDRED | MILLION DOLLARS *YEARLY",
+   "scene": {
+    "type": "number",
+    "big": "$800M",
+    "label": "LATE FEES",
+    "prop": "moneybag",
+    "on": "eight"
+   }
+  },
+  {
+   "text": "Then, a tiny startup called Netflix showed up.",
+   "caps": "THEN, A *TINY | STARTUP CALLED *NETFLIX | SHOWED *UP",
+   "scene": {
+    "type": "think",
+    "mood": "smirk",
+    "prop": "bulb",
+    "label": "NEW IDEA?",
+    "on": "Netflix"
+   }
+  },
+  {
+   "text": "Netflix mailed DVDs with absolutely no deadlines.",
+   "caps": "NETFLIX MAILED *DVDS | WITH ABSOLUTELY *NO | *DEADLINES",
+   "scene": {
+    "type": "travel",
+    "prop": "letter",
+    "label": "NO LATE FEES",
+    "on": "mailed"
+   }
+  },
+  {
+   "text": "But they were bleeding cash and needed help.",
+   "caps": "BUT THEY *WERE | BLEEDING *CASH | AND NEEDED *HELP",
+   "scene": {
+    "type": "danger",
+    "prop": "bill",
+    "label": "BURNING CASH",
+    "crack": true,
+    "on": "bleeding"
+   }
+  },
+  {
+   "text": "So Netflix founders flew straight to Blockbuster headquarters.",
+   "caps": "SO NETFLIX *FOUNDERS | FLEW STRAIGHT *TO | BLOCKBUSTER *HEADQUARTERS",
+   "scene": {
+    "type": "map",
+    "prop": "plane",
+    "where": "west",
+    "to": "center",
+    "big": "DALLAS",
+    "label": "THE MEETING",
+    "on": "flew"
+   }
+  },
+  {
+   "text": "They offered to sell for fifty million dollars.",
+   "caps": "THEY OFFERED *TO | SELL FOR *FIFTY | MILLION *DOLLARS",
+   "scene": {
+    "type": "versus",
+    "prop": "moneybag",
+    "prop2": "rocket",
+    "label": "$50M PRICE",
+    "label2": "THE FUTURE",
+    "on": "fifty"
+   }
+  },
+  {
+   "text": "Well, Blockbuster's chief executive literally laughed out loud!",
+   "caps": "WELL, BLOCKBUSTER'S *CHIEF | EXECUTIVE LITERALLY *LAUGHED | OUT *LOUD",
+   "scene": {
+    "type": "react",
+    "mood": "smirk",
+    "label": "NO WAY!",
+    "on": "laughed"
+   }
+  },
+  {
+   "text": "He believed physical retail would always dominate.",
+   "caps": "HE BELIEVED *PHYSICAL | RETAIL WOULD *ALWAYS | *DOMINATE",
+   "scene": {
+    "type": "think",
+    "prop": "house",
+    "label": "STORES RULE",
+    "on": "retail"
+   }
+  },
+  {
+   "text": "Plus, buying Netflix threatened their golden late fees.",
+   "caps": "PLUS, BUYING *NETFLIX | THREATENED THEIR *GOLDEN | LATE *FEES",
+   "scene": {
+    "type": "danger",
+    "prop": "lock",
+    "label": "PROTECT FEES",
+    "crack": false,
+    "on": "threatened"
+   }
+  },
+  {
+   "text": "So Blockbuster politely showed them the exit door.",
+   "caps": "SO BLOCKBUSTER *POLITELY | SHOWED THEM *THE | EXIT *DOOR",
+   "scene": {
+    "type": "travel",
+    "prop": "footprint",
+    "label": "REJECTED",
+    "on": "exit"
+   }
+  },
+  {
+   "text": "But that scrappy startup pivoted directly into streaming.",
+   "caps": "BUT THAT *SCRAPPY | STARTUP PIVOTED *DIRECTLY | INTO *STREAMING",
+   "scene": {
+    "type": "chart",
+    "values": [
+     10,
+     30,
+     85
+    ],
+    "effect": "up",
+    "big": "STREAM",
+    "label": "SUBSCRIBERS",
+    "on": "streaming"
+   }
+  },
+  {
+   "text": "Suddenly, millions of loyal renters stayed home.",
+   "caps": "SUDDENLY, *MILLIONS | OF LOYAL *RENTERS | STAYED *HOME",
+   "scene": {
+    "type": "phone",
+    "labels": [
+     "STREAM MOVIE?",
+     "CLICK TO WATCH",
+     "NO LATE FEES!"
+    ],
+    "label": "DISRUPTION",
+    "on": "home"
+   }
+  },
+  {
+   "text": "Blockbuster scrambled to launch their own digital service,",
+   "caps": "BLOCKBUSTER *SCRAMBLED | TO LAUNCH *THEIR | OWN DIGITAL *SERVICE",
+   "scene": {
+    "type": "timer",
+    "prop": "clock",
+    "labels": [
+     "TOO LATE",
+     "OUT OF TIME"
+    ],
+    "exit": true,
+    "on": "scrambled"
+   }
+  },
+  {
+   "text": "but billions in crushing debt dragged them down.",
+   "caps": "BUT BILLIONS *IN | CRUSHING DEBT *DRAGGED | THEM *DOWN",
+   "scene": {
+    "type": "stack",
+    "prop": "bill",
+    "big": "$1B+",
+    "label": "DEBT PILE",
+    "on": "debt"
+   }
+  },
+  {
+   "text": "In twenty ten, Blockbuster filed for total bankruptcy.",
+   "caps": "IN TWENTY *TEN | BLOCKBUSTER FILED *FOR | TOTAL *BANKRUPTCY",
+   "scene": {
+    "type": "building",
+    "prop": "house",
+    "label": "BLOCKBUSTER",
+    "effect": "fall",
+    "on": "bankruptcy"
+   }
+  },
+  {
+   "text": "Today, Netflix is worth over two hundred billion.",
+   "caps": "TODAY, NETFLIX *IS | WORTH OVER *TWO | HUNDRED *BILLION",
+   "scene": {
+    "type": "number",
+    "big": "$200B+",
+    "label": "MARKET VALUE",
+    "prop": "trophy",
+    "on": "hundred"
+   }
+  },
+  {
+   "text": "That fifty million dollar laugh cost an entire empire!",
+   "caps": "THAT FIFTY *MILLION | DOLLAR LAUGH *COST | AN ENTIRE *EMPIRE",
+   "scene": {
+    "type": "outro",
+    "prop": "crown",
+    "exit": true,
+    "on": "laugh"
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 72.414,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ }
+}
