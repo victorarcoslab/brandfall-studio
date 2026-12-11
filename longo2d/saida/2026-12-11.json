@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-11",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-11T09:50:44+00:00",
+ "title": "How Firing 3,400 Top Workers Killed Circuit City",
+ "topic": "Cutting top sales talent for short-term savings destroys enterprise value",
+ "duration": 809.9,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "90.90: on-screen text 'ATTENTIVE SERVIC' is truncated/cut off"
+  ]
+ },
+ "words": 1857,
+ "minutos_de_maquina": 34.4,
+ "video_id": "wCyd8E1Dz1k",
+ "url": "https://youtu.be/wCyd8E1Dz1k",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
