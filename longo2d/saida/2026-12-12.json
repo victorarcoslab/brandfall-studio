@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-12",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-12T06:40:56+00:00",
+ "title": "The $2.1 Billion Mistake: Why Target Canada Failed",
+ "topic": "rushing logistics without clean data destroys market expansion",
+ "duration": 810.9,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "334.95: empty white box (missing content)",
+   "639.45: empty white box (missing content)"
+  ]
+ },
+ "words": 1890,
+ "minutos_de_maquina": 38.2,
+ "video_id": "iS8HKCBv7AY",
+ "url": "https://youtu.be/iS8HKCBv7AY",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
