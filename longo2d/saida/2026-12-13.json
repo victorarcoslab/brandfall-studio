@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-13",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-13T05:19:24+00:00",
+ "title": "How GoPro Lost 95% of Its Value: The Fatal Pivot",
+ "topic": "Mistaking hardware virality for a scalable media platform destroys value",
+ "duration": 805.6,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "190.95: on-screen label and caption overlap ('ENTERTAINMENT' and 'SPONSORSHIPS AND')",
+   "733.65: on-screen text lines overlap ('LOW-MARGIN' and 'MANUFACTURING COSTS.')"
+  ]
+ },
+ "words": 1891,
+ "minutos_de_maquina": 34.3,
+ "video_id": "dpKwbQ_YFuY",
+ "url": "https://youtu.be/dpKwbQ_YFuY",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
