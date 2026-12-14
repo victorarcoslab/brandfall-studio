@@ -1,8 +1,9 @@
 {
  "nome": "Brandfall",
  "nicho": "how giant companies rose, fell and what they missed",
- "formato": "one real, well-documented company rise or fall (or a near-death comeback) with the key year, the key number and the one decision that changed everything. Company names as plain text, no logos.",
+ "formato": "ONE decision of a household-name company whose product the viewer has held or used (a phone, a console, a toy, a snack, an app): open on that product in the viewer's hands ('You probably owned one.'), then the one decision, then what happened year by year with the key number. Real and well documented. Company names as plain text, no logos.",
  "cenas": [
+  "hook",
   "building",
   "chart",
   "number",
@@ -80,5 +81,22 @@
     -1
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 ties the product to the viewer ('You probably had this phone in your pocket.'); scene 1 shows the product itself (hook with action 'show'), not a building.",
+  "titulos": [
+   "Why Yahoo Said No to Buying Google",
+   "How Nintendo Accidentally Created PlayStation",
+   "What Happened to the Phone Everyone Had?"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "lost everything",
+   "bankrupt",
+   "empire",
+   "billion-dollar mistake"
+  ],
+  "fora": "personal finance tips, engineering failures, scams"
  }
 }
