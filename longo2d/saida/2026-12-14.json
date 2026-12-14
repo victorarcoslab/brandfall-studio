@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-14",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-14T04:31:13+00:00",
+ "title": "How Bed Bath & Beyond Ruined a $12 Billion Empire",
+ "topic": "Replacing high-demand brands with private labels destroys customer loyalty",
+ "duration": 804.1,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "291.45: frame is missing its main illustration and displays a rendering glitch on the left side"
+  ]
+ },
+ "words": 1809,
+ "minutos_de_maquina": 33.4,
+ "video_id": "MjIULfA61Po",
+ "url": "https://youtu.be/MjIULfA61Po",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
