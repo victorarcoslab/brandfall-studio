@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-16",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-16T06:42:29+00:00",
+ "title": "The Osborne Effect: How One Announcement Killed an Empire",
+ "topic": "Pre-announcing unready products cannibalizes vital current cash flow",
+ "duration": 752.5,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "479.40: narration says 1795 but image says $1,295"
+  ]
+ },
+ "words": 1758,
+ "minutos_de_maquina": 24.7,
+ "video_id": "oto19uB3wYA",
+ "url": "https://youtu.be/oto19uB3wYA",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
