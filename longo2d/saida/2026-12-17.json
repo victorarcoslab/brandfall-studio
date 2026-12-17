@@ -2,19 +2,26 @@
  "date": "2026-12-17",
  "canal": "Brandfall",
  "status": "erro",
- "at": "2026-12-17T01:35:22+00:00",
- "title": "How Krispy Kreme Lost 90% by Selling Everywhere",
- "topic": "Flooding wholesale channels with exclusive retail products destroys brand equity",
- "duration": 647.8,
+ "at": "2026-12-17T01:54:53+00:00",
+ "title": "How Craigslist Won Every Market While Charging Nothing",
+ "topic": "Ignoring network effects in digital marketplaces destroys platform dominance",
+ "duration": 708.7,
  "qa_visual": {
   "ok": false,
   "problems": [
-   "380.70: The on-screen text 'FUNDAMENTALLY BROK' is misspelled and cut off.",
-   "477.90: The on-screen text 'STORE PROFITABILITY WAS' is cut off at the end of the frame."
+   "44.25: The title 'THE ACCIDENTAL EMPIRE' contradicts the narration which focuses on Craigslist (the company is not named, but the context is clear).",
+   "168.15: The text 'ENGINE OF THEIR' is grammatically incomplete and nonsensical in the context of the narration.",
+   "203.55: The text 'INEVITABLY CAUGHT THE' is grammatically incomplete and nonsensical.",
+   "238.95: The label 'EBAY FOOTPRINT' appears on a map, but the narration does not mention eBay.",
+   "309.75: The text 'THEIR TERRITORY.' is grammatically incomplete.",
+   "469.05: The text 'REPUTATION ERODED BY DANGEROUS ENCOUNTERS' and 'A DANGEROUS ENCOUNTER' contradicts the narration which focuses on the site's success and utility.",
+   "504.45: The comparison 'BAZAAR VS BANK' is not supported by the narration.",
+   "522.15: The text 'IT WAS DEMANDING' contradicts the narration which describes the site as free and frictionless.",
+   "575.25: The text 'PIVOT WASN'T A' is grammatically incomplete."
   ]
  },
- "words": 1765,
- "minutos_de_maquina": 18.7,
+ "words": 1885,
+ "minutos_de_maquina": 15.9,
  "etapa": "publicar",
  "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
 }
