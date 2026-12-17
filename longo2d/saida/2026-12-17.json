@@ -2,19 +2,19 @@
  "date": "2026-12-17",
  "canal": "Brandfall",
  "status": "erro",
- "at": "2026-12-17T00:59:56+00:00",
- "title": "How a $5 Billion Satellite Bet Vanished in 9 Months",
- "topic": "Locking long-cycle capital into rigid systems creates stranded assets",
- "duration": 841.0,
+ "at": "2026-12-17T01:35:22+00:00",
+ "title": "How Krispy Kreme Lost 90% by Selling Everywhere",
+ "topic": "Flooding wholesale channels with exclusive retail products destroys brand equity",
+ "duration": 647.8,
  "qa_visual": {
   "ok": false,
   "problems": [
-   "367.50: text says PART 4 THE THREE THOUSAND but narration is about $3.4 billion in high-yield junk bonds",
-   "493.50: text says PART 5 THE TEN THOUSAND"
+   "380.70: The on-screen text 'FUNDAMENTALLY BROK' is misspelled and cut off.",
+   "477.90: The on-screen text 'STORE PROFITABILITY WAS' is cut off at the end of the frame."
   ]
  },
- "words": 1884,
- "minutos_de_maquina": 34.3,
+ "words": 1765,
+ "minutos_de_maquina": 18.7,
  "etapa": "publicar",
  "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
 }
