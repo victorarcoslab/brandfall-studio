@@ -1,32 +1,21 @@
 {
  "date": "2026-12-17",
  "canal": "Brandfall",
- "status": "erro",
- "at": "2026-12-17T02:12:08+00:00",
- "title": "How Harley-Davidson Lost Its Way",
- "topic": "Ignoring core customer data to chase fleeting mass trends",
- "duration": 608.2,
+ "status": "publicado",
+ "at": "2026-12-17T02:29:58+00:00",
+ "title": "How a $1 Billion Illusion Crushed Boston Market",
+ "topic": "Financing customer growth with corporate debt hides fatal economics",
+ "duration": 654.2,
  "qa_visual": {
   "ok": false,
   "problems": [
-   "220.40: Text 'DIAGNOSIS FAIL' is irrelevant to the narration and appears to be a placeholder or error.",
-   "235.60: Text 'DIAGNOSIS FAIL' is visible in the background of the lightbulb icon.",
-   "372.40: Text 'SUBSIDIARY SHUTD' is cut off/misspelled.",
-   "402.80: Text 'RESTRUCTURING HIT' does not match the narration context of the $125 million loss.",
-   "418.00: Text 'PART 6' contradicts the narrative flow of the story.",
-   "433.20: Text 'THEIR CREATIVE' is nonsensical in the context of the narration.",
-   "448.40: Text 'OUTSTANDING SUPPLIER CONTRACTS' is irrelevant to the narration.",
-   "463.60: Text 'R&D FAILURE' is not mentioned in the narration.",
-   "524.40: Text 'YOU ALIENATED US' is not mentioned in the narration.",
-   "539.60: Frame is empty/blank.",
-   "554.80: Text 'NEW IDENTITY' and 'IGNORES REALITY' are not mentioned in the narration.",
-   "570.00: Text 'EVOLUTION' is not mentioned in the narration.",
-   "585.20: Text 'IS NOT ABOUT' is incomplete and not mentioned in the narration.",
-   "600.40: Text 'IF YOU ENJOYED' is a call to action that does not fit the documentary style of the narration."
+   "41.00: apple icon used to illustrate 'poultry'"
   ]
  },
- "words": 1606,
- "minutos_de_maquina": 16.6,
- "etapa": "publicar",
- "erro": "RuntimeError: início do upload: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:490055838391'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Video Uploa"
+ "words": 1618,
+ "minutos_de_maquina": 26.5,
+ "video_id": "4v6LejuM_78",
+ "url": "https://youtu.be/4v6LejuM_78",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
 }
