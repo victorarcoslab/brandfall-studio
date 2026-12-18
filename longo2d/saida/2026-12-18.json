@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "canal": "Brandfall",
+ "status": "publicado",
+ "at": "2026-12-18T18:14:31+00:00",
+ "title": "How RadioShack Traded a $3 Billion Empire for Phones",
+ "topic": "Abandoning high-margin niche retail for third-party commissions destroys store empires",
+ "duration": 828.5,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "time: 217.35: misspelled on-screen text 'WIRIN' instead of 'WIRING'",
+   "time: 403.65: contradictory labels 'NO NEGOTIATION!' and 'FOR REAL NEGOTIATION.'",
+   "time: 714.15: garbled on-screen text 'BUSINESS DISAPPEAR?'"
+  ]
+ },
+ "words": 1900,
+ "minutos_de_maquina": 55.2,
+ "video_id": "OHgorBOGyKA",
+ "url": "https://youtu.be/OHgorBOGyKA",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
